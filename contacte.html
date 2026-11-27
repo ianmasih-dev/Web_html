@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contacte - FC Barcelona Stars</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contacte</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="informacio.html">Informació</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Les nostres dades</h2>
+
+            <p>Si tens algun dubte, pots contactar amb nosaltres.</p>
+
+            <p>Correu electrònic: info@barcelonastars.com</p>
+            <p>Telèfon: 600 123 456</p>
+            <p>Horari: De dilluns a divendres, de 16:00 a 20:00.</p>
+        </section>
+
+        <section>
+            <h2>Envia'ns un missatge</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="nom">Nom:</label>
+                    <input type="text" id="nom" name="nom" required>
+                </p>
+
+                <p>
+                    <label for="email">Correu electrònic:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="motiu">Motiu de contacte:</label>
+
+                    <select id="motiu" name="motiu" required>
+                        <option value="">Selecciona una opció</option>
+                        <option value="inscripcio">Inscripció</option>
+                        <option value="informacio">Demanar informació</option>
+                        <option value="altres">Altres</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="missatge">Missatge:</label>
+                    <textarea id="missatge" name="missatge" rows="5" cols="30" required></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="condicions" name="condicions" required>
+                    <label for="condicions">Accepto les condicions del formulari.</label>
+                </p>
+
+                <button type="submit">Enviar missatge</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FC Barcelona Stars - 2026</p>
+    </footer>
+
+</body>
+</html>
